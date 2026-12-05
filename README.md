@@ -1,11 +1,11 @@
 # 👋 Hey, I’m Kalpesh! (aka Kal-el)
 
 **Jack of all trades. CS Engineer living in India.**  
-I build things at the intersection of **Machine Learning, AI, and Full-Stack systems** — then break them, fix them, and scale them.
+I build things at the intersection of **Machine Learning, AI, and Full-Stack systems** — and scale them.
 
 ---
 
-## 🚀 What I’m Currently Working On
+##  What I’m Currently Working On
 - Building **ML-powered, real-world systems** 
 - Applied **Machine Learning & Deep Learning**
 - Backend-heavy projects with AI brains
@@ -13,7 +13,7 @@ I build things at the intersection of **Machine Learning, AI, and Full-Stack sys
 
 ---
 
-## 🧠 Tech & Tools I Use
+##  Tech & Tools I Use
 - **Languages:** Python  
 - **ML/DL:** PyTorch, TensorFlow  
 - **Backend:** FastAPI  
@@ -23,7 +23,7 @@ I build things at the intersection of **Machine Learning, AI, and Full-Stack sys
 
 ---
 
-## 🧩 How I Think
+##  How I Think
 - Build first, optimize later  
 - Systems > scripts  
 - If it doesn’t scale, it doesn’t count  
@@ -31,7 +31,7 @@ I build things at the intersection of **Machine Learning, AI, and Full-Stack sys
 
 ---
 
-## 🌌 Interests
+##  Interests
 - Artificial Intelligence & AGI  
 - Astronomy & stargazing (yes, I look up when models are training)
 - Cutting-edge tech
